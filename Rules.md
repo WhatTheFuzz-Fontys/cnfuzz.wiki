@@ -22,6 +22,9 @@
 ### User Story
 //TODO
 
+## Sprint Board
+//TODO
+
 ## Name convention branches
 Every new branch has to start with what it's supposed to fix/do. For instance, bug, fix, or feature.
 
