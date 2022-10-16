@@ -1,9 +1,12 @@
 Welcome to the cnfuzz wiki!
 
 # Members
- - [Bart van de Leur](https://github.com/BvandeLeur)
- - [Mitch Kessels](https://github.com/MiKessels)
- - [Robert Kabadayi](https://github.com/PowerNerd-16bit)
+ - [Bart van de Leur](https://github.com/BvandeLeur) - Student
+ - [Mitch Kessels](https://github.com/MiKessels) - Student
+ - [Robert Kabadayi](https://github.com/PowerNerd-16bit) - Student
+ - [Luuk van den Maagdenberg](https://github.com/Luukvdm) - Stakeholder SUE (Lead Developer, CNFUZZ)
+ - Ron Melotte - Teacher
+ - Pascal Dauphin - Teacher
 
 # Sprints - Milestones
  - [x] 20.09.22 - 10.10.22 | [Sprint 1](https://github.com/WhatTheFuzz-Fontys/cnfuzz/milestone/6)
