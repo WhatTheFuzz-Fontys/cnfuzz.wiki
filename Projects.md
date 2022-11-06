@@ -1,6 +1,6 @@
 # Sprint Board
 ## Different boards in one board
-There are different boards in our sprint board. This is accomplished with some filters.
+There are different boards in our [sprint board](https://github.com/orgs/WhatTheFuzz-Fontys/projects/1). This is accomplished with some filters.
  - **Overview**, all tasks, issues, user stories, etc. are visible on this board.
  - **Personal Board**, only tasks for the current user are visible.
  - **Active Sprint (ends dd.mm.yyyy)**, current sprint, the filter needs to be changed per sprint. Milestone 'Sprint 1' for instance.
